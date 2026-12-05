@@ -13,10 +13,11 @@ edit_uri = "edit/main/docs/"
 nav = [
   { "Home" = "index.md" },
   { "Notes" = [
-    "notes/index.md",
-    { "Git" = "notes/git.md" },
-    { "Windows" = "notes/windows.md" },
-  ] },
+  "notes/index.md",
+  { "Git" = "notes/git.md" },
+  { "Windows" = "notes/windows.md" },
+  { "Docker" = "notes/docker.md" },
+] },
   { "TIL" = "blog/index.md" },
   { "Tags" = "tags.md" },
   { "About" = [
@@ -41,7 +42,7 @@ post_url_format = "{slug}"
 [project.theme]
 # variant = "classic"
 # custom_dir = "overrides"
-# favicon = "images/favicon.png"
+favicon = "assets/favicon.png"
 language = "en"
 features = [
   "announce.dismiss",
@@ -72,7 +73,7 @@ features = [
   # "toc.integrate",
 ]
 
-# logo = "assets/logo.png"
+logo = "assets/logo.png"
 
 # [project.theme.icon]
 # logo = "lucide/smile"
