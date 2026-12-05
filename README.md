@@ -1,7 +1,7 @@
 # Panar Help
 
 My helpbook and personal index of things, built with [Zensical](https://zensical.org)
-and published to <https://panar85.github.io>.
+and published to <https://panar85.github.io/panar-help/>.
 
 ## Setup
 

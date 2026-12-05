@@ -4,6 +4,10 @@ on:
     branches:
       - master
       - main
+  # Adds a "Run workflow" button in the Actions tab. Use it to retry a failed
+  # deploy: "Re-run jobs" reuses the old run, which then holds more than one
+  # github-pages artifact and fails.
+  workflow_dispatch:
 permissions:
   contents: read
   pages: write
