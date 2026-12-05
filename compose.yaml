@@ -1,0 +1,18 @@
+services:
+  docs:
+    build: .
+    ports:
+      - "8000:8000"
+    # Run with `docker compose up --watch`. Docker watches the files on Windows
+    # and copies changes into the container, which works where a bind mount's
+    # file events don't reach the container (e.g. folders inside OneDrive).
+    develop:
+      watch:
+        - action: sync
+          path: ./docs
+          target: /docs/docs
+        - action: sync+restart
+          path: ./zensical.toml
+          target: /docs/zensical.toml
+        - action: rebuild
+          path: ./requirements.txt
